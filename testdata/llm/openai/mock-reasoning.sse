@@ -1,0 +1,18 @@
+data: {"id":"chatcmpl-mock","object":"chat.completion.chunk","created":0,"model":"mock-reasoning","choices":[{"index":0,"delta":{"role":"assistant","content":""},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-mock","object":"chat.completion.chunk","created":0,"model":"mock-reasoning","choices":[{"index":0,"delta":{"reasoning_content":"thinking "},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-mock","object":"chat.completion.chunk","created":0,"model":"mock-reasoning","choices":[{"index":0,"delta":{"content":"t1 "},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-mock","object":"chat.completion.chunk","created":0,"model":"mock-reasoning","choices":[{"index":0,"delta":{"content":"t2 "},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-mock","object":"chat.completion.chunk","created":0,"model":"mock-reasoning","choices":[{"index":0,"delta":{"content":"t3 "},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-mock","object":"chat.completion.chunk","created":0,"model":"mock-reasoning","choices":[{"index":0,"delta":{"content":"t4 "},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-mock","object":"chat.completion.chunk","created":0,"model":"mock-reasoning","choices":[{"index":0,"delta":{},"finish_reason":"stop"}]}
+
+data: {"id":"chatcmpl-mock","object":"chat.completion.chunk","created":0,"model":"mock-reasoning","choices":[],"usage":{"prompt_tokens":7,"completion_tokens":5,"total_tokens":12}}
+
+data: [DONE]
+

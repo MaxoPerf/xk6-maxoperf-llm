@@ -1,0 +1,20 @@
+data: {"id":"chatcmpl-mock","object":"chat.completion.chunk","created":0,"model":"mock-tool-call","choices":[{"index":0,"delta":{"role":"assistant","content":null},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-mock","object":"chat.completion.chunk","created":0,"model":"mock-tool-call","choices":[{"index":0,"delta":{"tool_calls":[{"index":0,"id":"call_mock","type":"function","function":{"name":"lookup","arguments":""}}]},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-mock","object":"chat.completion.chunk","created":0,"model":"mock-tool-call","choices":[{"index":0,"delta":{"tool_calls":[{"index":0,"function":{"arguments":"{\"city\":"}}]},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-mock","object":"chat.completion.chunk","created":0,"model":"mock-tool-call","choices":[{"index":0,"delta":{"tool_calls":[{"index":0,"function":{"arguments":" \"Pa"}}]},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-mock","object":"chat.completion.chunk","created":0,"model":"mock-tool-call","choices":[{"index":0,"delta":{"tool_calls":[{"index":0,"function":{"arguments":"ris"}}]},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-mock","object":"chat.completion.chunk","created":0,"model":"mock-tool-call","choices":[{"index":0,"delta":{"tool_calls":[{"index":0,"function":{"arguments":"\", \"n\":"}}]},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-mock","object":"chat.completion.chunk","created":0,"model":"mock-tool-call","choices":[{"index":0,"delta":{"tool_calls":[{"index":0,"function":{"arguments":" 1}"}}]},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-mock","object":"chat.completion.chunk","created":0,"model":"mock-tool-call","choices":[{"index":0,"delta":{},"finish_reason":"tool_calls"}]}
+
+data: {"id":"chatcmpl-mock","object":"chat.completion.chunk","created":0,"model":"mock-tool-call","choices":[],"usage":{"prompt_tokens":7,"completion_tokens":5,"total_tokens":12}}
+
+data: [DONE]
+

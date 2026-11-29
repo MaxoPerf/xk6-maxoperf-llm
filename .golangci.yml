@@ -1,0 +1,17 @@
+version: "2"
+linters:
+  enable:
+    - bodyclose
+    - gosec
+    - misspell
+    - revive
+    - unconvert
+    - unparam
+  exclusions:
+    rules:
+      - path: _test\.go # fixtures are read by name
+        linters: [gosec]
+formatters:
+  enable:
+    - gofmt
+    - goimports

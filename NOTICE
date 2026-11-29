@@ -1,0 +1,19 @@
+MaxoPerf load-testing plugins
+Copyright MaxoPerf
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party attribution
+-----------------------
+
+gatling/grpc contains code derived from the following Apache-2.0 projects:
+
+- gatling-grpc by phiSgr
+  https://github.com/phiSgr/gatling-grpc
+- gatling-ext by phiSgr
+  https://github.com/phiSgr/gatling-ext
+- grpc-java by The gRPC Authors (parts of `io.grpc.stub.ClientCalls` are adapted)
+  https://github.com/grpc/grpc-java
+
+Apache, Apache JMeter, k6, Gatling and Locust are trademarks of their respective
+owners. These plugins are independent and are not endorsed by those projects.

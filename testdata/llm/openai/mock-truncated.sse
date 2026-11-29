@@ -1,0 +1,6 @@
+data: {"id":"chatcmpl-mock","object":"chat.completion.chunk","created":0,"model":"mock-truncated","choices":[{"index":0,"delta":{"role":"assistant","content":""},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-mock","object":"chat.completion.chunk","created":0,"model":"mock-truncated","choices":[{"index":0,"delta":{"content":"t0 "},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-mock","object":"chat.completion.chunk","created":0,"model":"mock-truncated","choices":[{"index":0,"delta":{"content":"t1 "},"finish_reason":null}]}
+
