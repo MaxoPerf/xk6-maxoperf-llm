@@ -19,12 +19,11 @@ docker run --rm -u "$(id -u):$(id -g)" -v "$PWD:/xk6" grafana/xk6:1.5.1 \
   build v1.8.1 --with github.com/MaxoPerf/xk6-maxoperf-llm=./v1src
 ```
 
-k6 2.x, from a source checkout:
+k6 2.x, directly from the module (nothing to download):
 
 ```bash
-git clone https://github.com/MaxoPerf/load-testing-plugins
 docker run --rm -u "$(id -u):$(id -g)" -v "$PWD:/xk6" grafana/xk6:1.5.1 \
-  build v2.4.0 --with github.com/MaxoPerf/xk6-maxoperf-llm=./load-testing-plugins/k6/llm
+  build v2.4.0 --with github.com/MaxoPerf/xk6-maxoperf-llm@v0.1.0
 ```
 
 Then `./k6 run script.js`.
